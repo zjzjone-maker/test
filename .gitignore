@@ -7,6 +7,9 @@
 .agents/
 .codex/
 
+# Project-local excluded files
+/test/不应该传上去
+
 # Dependencies
 node_modules/
 vendor/
